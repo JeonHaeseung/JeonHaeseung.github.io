@@ -633,7 +633,7 @@ jsonresume:
   - basics
   # - interests
   - research experience
-  - industry experience
+  # - industry experience
   - education
   # - awards
   # - publications

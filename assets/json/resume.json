@@ -135,17 +135,6 @@
       "highlights": ["Led research on the first DL-based website fingerprinting model, achieving 41-55% gains over a previous SOTA. Built a Selenium crawler to collect 300K+ fresh samples over 1+ years, profiled unique data patterns, and benchmarked ML/DL baselines on a new dataset."]
     }
   ],
-  "industry experience": [
-    {
-      "name": "Samyang Data Systems Inc. | Cloud Solutions Team",
-      "position": "Cloud Engineer Intern",
-      "url": "",
-      "startDate": "2023-03-01",
-      "endDate": "2023-06-30",
-      "summary": "",
-      "highlights": ["Led a project developing a Golang monitoring agent and E2E pipeline that collects, stores, and visualizes real-time metrics from AWS infrastructure by utilizing InfluxDB and Grafana. Deployed agents to 10+ client servers, ensuring software reliability through stress tests."]
-    }
-  ],
   "awards": [
     {
       "title": "Nobel Prize in Physics",
